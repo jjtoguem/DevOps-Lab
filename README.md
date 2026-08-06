@@ -1,1 +1,2 @@
-Correction de s�curit� appliqu�e sur la branche principale.
+Correction de sécurité appliquée sur la branche principale.
+Fonctionnalité : système de connexion en cours de développement.
