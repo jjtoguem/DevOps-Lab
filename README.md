@@ -1,1 +1,2 @@
-Fonctionnalit� : syst�me de connexion en cours de d�veloppement.
+Fonctionnalité : système de connexion en cours de développement.
+Fonctionnalité : amélioration du système de connexion.
